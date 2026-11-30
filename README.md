@@ -2,11 +2,11 @@
 
 一块基于 **STM32F103C8T6** 的四层实验板，用于练习板级供电、SWD 下载、GPIO、ADC 和外设通信。板上带 USB-C 供电、CH340X 转串口、状态灯、用户按键和 ADC 旋钮，可外接 SPI OLED 显示旋钮的实时曲线。
 
-![首批投板的 PCB 顶层预览](images/pcb-top.png)
+![STM32 Control V2 首板焊接后上电实物](images/stm32-board-assembled.jpg)
 
 ## 样板实测
 
-已完成手工装配和基础调试。通过 SWD 下载点灯程序，验证 LED2、外部 8 MHz 晶体起振与时钟切换，以及 R9 旋钮在 SPI OLED 上的滚动曲线。电脑已识别 CH340X 串口设备。各功能的验证范围见[实测记录](tests/bring-up.md)。
+已完成手工装配和基础调试。通过 SWD 下载点灯程序，验证 LED2、外部 8 MHz 晶体起振与时钟切换，以及 R9 旋钮在 SPI OLED 上的滚动曲线。电脑已识别 CH340X 串口设备。[实测记录](tests/bring-up.md)附有 OLED 初次显示棋盘格的实拍和各项验证结果。
 
 ## 硬件设计
 

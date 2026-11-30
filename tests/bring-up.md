@@ -6,9 +6,16 @@
 | SWD | 识别到 Device ID 0x410、64 KB Flash，随后下载运行演示程序。 | 用 ST-Link 调试。 |
 | LED2 | 修复虚焊后，点灯程序可使 LED2 正常闪烁。 | PB0，低有效。 |
 | 外部晶体 | X1 标称 8 MHz，调试时确认 HSERDY 置位、SYSCLK 切换至 HSE。 | 通过状态寄存器确认起振和切换。 |
+| SPI OLED 棋盘格 | 外接 OLED 成功显示棋盘格。 | 验证四线 SPI 接线下的屏幕初始化和显存写入。 |
 | R9 → ADC → OLED | 用户实测显示旋钮输入的滚动曲线。 | SPI 模式，显示的是 ADC 采样值。 |
 | CH340X | 电脑识别 USB-SERIAL CH340 串口设备。 | MCU 与电脑之间的端到端收发尚未验证。 |
 | Q1 / CN1 | 首板调试时 Q1 支路曾异常，负载测试暂缓。 | 故障根因及带载能力待核实。 |
 | VBAT / RTC | 样板装有 CR1220。 | 当前硬件未配置 32.768 kHz 晶体，断电走时未验证。 |
 
 外部晶体试验通过调试器临时切换时钟。仓库里的常规演示固件使用内部 HSI。
+
+## SPI OLED 实拍
+
+![外接 SPI OLED 显示棋盘格，后方是 STM32 系统板](../images/oled-spi-checkerboard.jpg)
+
+这张照片拍于棋盘格测试阶段。随后烧录的旋钮曲线程序见[演示固件与接线](../firmware/README.md)。
