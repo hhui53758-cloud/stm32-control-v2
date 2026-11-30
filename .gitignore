@@ -1,0 +1,10 @@
+/firmware/*/Debug/
+/firmware/*/Release/
+*.elf
+*.map
+*.o
+*.d
+*.su
+*.list
+.metadata/
+*.bak
